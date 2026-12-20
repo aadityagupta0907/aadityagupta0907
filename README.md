@@ -38,7 +38,7 @@ I enjoy working with datasets, identifying patterns, performing exploratory anal
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">🌙 Sleep Health & Lifestyle Analysis</h3>
+<h3 align="center">🐍 Python | Sleep Health & Lifestyle Analysis</h3>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
