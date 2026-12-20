@@ -23,13 +23,12 @@ I'm Aditya Gupta, a BMS student passionate about Data Analytics, Business Intell
 
 I enjoy working with datasets, identifying patterns, performing exploratory analysis and transforming raw information into meaningful insights.
 
-- 🔭 **Currently Working On:** Python, SQL and Data Analytics projects
-- 🌱 **Currently Learning:** Statistics, Power BI and Advanced SQL
-- 💡 **Areas of Interest:** Data Analytics and Business Intelligence
-- 🧠 **Technical Interests:** Data Cleaning, EDA and Database Management
-- 🎯 **Career Goal:** To grow as a Data Analyst
-- ⚡ **Fun Fact:** I enjoy discovering patterns hidden inside datasets.
-
+- 🔭 **Working With:** Python, SQL, Excel and Power BI for data analysis and business intelligence
+- 🌱 **Currently Learning:** Python for Data Analysis (Pandas, NumPy and Data Visualization), Statistics, Advanced SQL and Power BI
+- 💡 **Areas of Interest:** Data Analytics, Business Intelligence and Data-driven Decision Making
+- 🧠 **Technical Focus:** Data Cleaning, Exploratory Data Analysis, SQL Querying and Interactive Dashboard Development
+- 🎯 **Career Goal:** Building a career in Data Analytics and Business Intelligence
+- ⚡ **Fun Fact:** I enjoy transforming raw data into meaningful insights.
 ---
 
 ## 🚀 Featured Projects
