@@ -97,6 +97,35 @@ Hands-on SQL practice covering database management and query-writing concepts.
 
 </td>
 </tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">📊 Power BI & Business Intelligence</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/DAX-512BD4?style=for-the-badge"/>
+</p>
+
+Hands-on experience in building interactive dashboards and transforming data into meaningful business insights.
+
+**Key Areas**
+- Interactive dashboard creation
+- Data visualization and reporting
+- DAX measures and calculations
+- KPI analysis
+- Business performance insights
+
+<p align="center">
+<img src="https://img.shields.io/badge/Business_Intelligence-0078D4?style=for-the-badge"/>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ---
@@ -111,7 +140,7 @@ Hands-on SQL practice covering database management and query-writing concepts.
 | Python | Practice and data analysis |
 | SQL | Database and query practice |
 | Excel | Projects coming soon |
-| Power BI | Dashboard projects coming soon |
+| Power BI | Interactive dashboards and business intelligence |
 
 </details>
 
