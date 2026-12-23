@@ -129,22 +129,6 @@ Hands-on experience in building interactive dashboards and transforming data int
 
 ---
 
-## 📂 More Data & Analytics Projects
-
-<details>
-<summary><b>📊 Explore More Projects</b></summary>
-
-| Area | Work |
-|---|---|
-| Python | Practice and data analysis |
-| SQL | Database and query practice |
-| Excel | Projects coming soon |
-| Power BI | Interactive dashboards and business intelligence |
-
-</details>
-
----
-
 ## 🛠️ Tech Stack & Tools
 
 ### 💻 Programming Languages
