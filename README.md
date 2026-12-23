@@ -175,21 +175,8 @@ Hands-on experience in building interactive dashboards and transforming data int
 
 </div>
 
-### 📈 Contribution Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aadityagupta0907&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
 ---
 
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=aadityagupta0907&theme=tokyonight&no-frame=true&row=1&column=6"/>
-
-</div>
-
----
 
 ## 🤝 Connect With Me
 
