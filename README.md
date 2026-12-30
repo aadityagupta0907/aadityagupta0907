@@ -96,7 +96,7 @@ Exploratory analysis of sleep patterns, lifestyle habits, stress levels and heal
 - Insight generation.
 
 <p align="center">
-<a href="https://github.com/aadityagupta0907/Sleep-Health-Analysis">
+<a href="https://github.com/aadityagupta0907/Sleep-Health-Analysis-">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
 </a>
 </p>
@@ -127,7 +127,7 @@ Hands-on SQL practice covering database management, relational concepts and anal
 - CASE statements.
 
 <p align="center">
-<a href="https://github.com/aadityagupta0907?tab=repositories">
+<a href="https://github.com/aadityagupta0907/SQL-Data-Analysis-Project">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
 </a>
 </p>
@@ -155,7 +155,7 @@ Developing practical knowledge of analytical techniques and tools used to unders
 - Business insights.
 
 <p align="center">
-<a href="https://github.com/aadityagupta0907?tab=repositories">
+<a href="https://github.com/aadityagupta0907/Sales-Performance-Business-Insights">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
 </a>
 </p>
