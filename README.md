@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # 👋 Hi, I'm Aditya Gupta
@@ -63,7 +64,7 @@ Interactive Business Intelligence dashboard focused on understanding coffee shop
 
 <p align="center">
 <a href="https://github.com/aadityagupta0907/Coffee-Shop-Sales-Analysis">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="View Project"/>
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
 </a>
 </p>
 
@@ -96,7 +97,7 @@ Exploratory analysis of sleep patterns, lifestyle habits, stress levels and heal
 
 <p align="center">
 <a href="https://github.com/aadityagupta0907/Sleep-Health-Analysis">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="View Project"/>
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
 </a>
 </p>
 
@@ -127,7 +128,7 @@ Hands-on SQL practice covering database management, relational concepts and anal
 
 <p align="center">
 <a href="https://github.com/aadityagupta0907?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-0078D4?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"/>
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
 </a>
 </p>
 
@@ -154,7 +155,9 @@ Developing practical knowledge of analytical techniques and tools used to unders
 - Business insights.
 
 <p align="center">
-<img src="https://img.shields.io/badge/CONTINUOUS_LEARNING-0078D4?style=for-the-badge" alt="Continuous Learning"/>
+<a href="https://github.com/aadityagupta0907?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
+</a>
 </p>
 
 </td>
