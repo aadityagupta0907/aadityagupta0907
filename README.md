@@ -11,8 +11,6 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=aadityagupta0907&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
-
 </div>
 
 ---
