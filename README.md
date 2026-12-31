@@ -13,8 +13,6 @@
 
 </div>
 
----
-
 ## 👨‍💻 About Me
 
 I'm **Aditya Gupta**, a BMS student with a growing interest in Data Analytics and Business Intelligence.
@@ -197,17 +195,33 @@ Developing practical knowledge of analytical techniques and tools used to unders
 
 ---
 
+## 🤝 Connect With Me
+
+<div align="center">
+
+Interested in connecting or discussing Data Analytics, Business Intelligence and technology?
+
+<a href="https://www.linkedin.com/in/aditya-gupta-a490313b8/">
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
+</a>
+
+</div>
+
+---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=aadityagupta0907&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=aadityagupta0907&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadityagupta0907&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aadityagupta0907&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 
 <br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=aadityagupta0907&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+</div>
 
 </div>
 
