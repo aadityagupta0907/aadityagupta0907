@@ -59,9 +59,7 @@ Interactive Business Intelligence dashboard focused on understanding coffee shop
 - Data transformation using Power Query.
 
 <p align="center">
-<a href="https://github.com/aadityagupta0907/Coffee-Shop-Sales-Analysis">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
-</a>
+<a href="https://github.com/aadityagupta0907/Coffee-Shop-Sales-Analysis">View Repository →</a>
 </p>
 
 </td>
@@ -92,9 +90,7 @@ Exploratory analysis of sleep patterns, lifestyle habits, stress levels and heal
 - Insight generation.
 
 <p align="center">
-<a href="https://github.com/aadityagupta0907/Sleep-Health-Analysis-">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
-</a>
+<a href="https://github.com/aadityagupta0907/Sleep-Health-Analysis-">View Repository →</a>
 </p>
 
 </td>
@@ -110,12 +106,13 @@ Exploratory analysis of sleep patterns, lifestyle habits, stress levels and heal
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
 </p>
 
-Hands-on SQL practice covering database management, relational concepts and analytical querying.
+Hands-on SQL project covering database management, relational concepts and data querying using MySQL.
 
 **Topics Covered**
 - Database and table creation.
 - Data insertion and manipulation.
 - Constraints and filtering.
+- DQL: SELECT, WHERE and ORDER BY.
 - Aggregate functions.
 - GROUP BY and HAVING.
 - Joins and subqueries.
@@ -123,9 +120,7 @@ Hands-on SQL practice covering database management, relational concepts and anal
 - CASE statements.
 
 <p align="center">
-<a href="https://github.com/aadityagupta0907/SQL-Data-Analysis-Project">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
-</a>
+<a href="https://github.com/aadityagupta0907/SQL-Data-Analysis-Project">View Repository →</a>
 </p>
 
 </td>
@@ -151,9 +146,7 @@ Developing practical knowledge of analytical techniques and tools used to unders
 - Business insights.
 
 <p align="center">
-<a href="https://github.com/aadityagupta0907/Sales-Performance-Business-Insights">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
-</a>
+<a href="https://github.com/aadityagupta0907/Sales-Performance-Business-Insights">View Repository →</a>
 </p>
 
 </td>
@@ -168,6 +161,7 @@ Developing practical knowledge of analytical techniques and tools used to unders
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,mysql" height="50" alt="Python and MySQL"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
 </p>
 
 ### 📊 Data Analysis & Visualization
@@ -213,15 +207,7 @@ Interested in connecting or discussing Data Analytics, Business Intelligence and
 
 <div align="center">
 
-<img height="180" src="https://github-stats-extended.vercel.app/api?username=aadityagupta0907&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
-
-<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aadityagupta0907&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
-
-<br/><br/>
-
 <img src="https://streak-stats.demolab.com?user=aadityagupta0907&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
-
-</div>
 
 </div>
 
